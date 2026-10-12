@@ -22,7 +22,7 @@
 
 I wanted to share my passion with my kids: music and video games.
 
-I built a quick Python script on a Raspberry Pi that played a track when an NFC tag was scanned. My kid loved it. Instead of nursery rhymes on repeat, I was listening to my favourite video game soundtracks while my son discovered them. It needed an easy way to add tracks and tags without touching code.
+I built a quick Python script on a Raspberry Pi that played a track when an NFC tag was scanned. My kids loved it. Instead of nursery rhymes on repeat, I was listening to my favourite video game soundtracks while my sons discovered them. It needed an easy way to add tracks and tags without touching code.
 
 That was the proof of concept. Today The Open Music Box is a real product in the making: a compact ESP32 player, a mobile app, and a design that keeps one promise. What you bought stays yours.
 
