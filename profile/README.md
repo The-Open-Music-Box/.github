@@ -46,7 +46,7 @@ That was the proof of concept. Today The Open Music Box is a real product in the
 </picture>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/The-Open-Music-Box/.github/main/profile/assets/musicbox-v4-render.jpg" alt="The MusicBox V4 prototype with a card in its slot" width="420" />
+  <img src="https://raw.githubusercontent.com/The-Open-Music-Box/.github/main/profile/assets/musicbox-v4-render.png" alt="The MusicBox V4 prototype with a card in its slot" width="420" />
 </p>
 
 **What you do from your phone**<br/>You add your music, your stories and your podcasts, you create playlists and you link each one to an NFC card. Standard cards, stickers or figurines, nothing proprietary.
