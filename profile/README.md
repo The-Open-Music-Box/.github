@@ -15,7 +15,7 @@
   <a href="https://theopenmusicbox.com"><img src="https://img.shields.io/badge/Website-theopenmusicbox.com-264C6E?style=flat-square&labelColor=C7DEC9" alt="Website" /></a>
   <a href="https://discord.gg/5sUnQ553Af"><img src="https://img.shields.io/badge/Discord-join%20the%20community-264C6E?style=flat-square&labelColor=FFE8B0" alt="Discord" /></a>
   <a href="https://testflight.apple.com/join/5vC2Dfzg"><img src="https://img.shields.io/badge/iOS%20app-open%20beta-264C6E?style=flat-square&labelColor=F8C9B9" alt="iOS app open beta" /></a>
-  <img src="https://img.shields.io/badge/Android%20app-closed%20beta-264C6E?style=flat-square&labelColor=E8DFC9" alt="Android app closed beta" />
+  <a href="https://groups.google.com/g/tmb-android-beta"><img src="https://img.shields.io/badge/Android%20app-closed%20beta-264C6E?style=flat-square&labelColor=E8DFC9" alt="Android app closed beta" /></a>
   <a href="https://github.com/The-Open-Music-Box/enclosure"><img src="https://img.shields.io/badge/Enclosure-CERN--OHL--S%20v2-264C6E?style=flat-square&labelColor=FDF8EF" alt="Enclosure under CERN-OHL-S v2" /></a>
   <a href="https://www.instagram.com/theopenmusicbox/"><img src="https://img.shields.io/badge/Instagram-%40theopenmusicbox-264C6E?style=flat-square&labelColor=C7DEC9" alt="Instagram" /></a>
   <a href="https://www.facebook.com/theopenmusicbox"><img src="https://img.shields.io/badge/Facebook-theopenmusicbox-264C6E?style=flat-square&labelColor=FFE8B0" alt="Facebook" /></a>
@@ -92,7 +92,7 @@ Handy with tools? The assembly guide, the parts list and the software are on the
 1. **Assemble the hardware** following the [build guide](https://theopenmusicbox.com/en/build/), BOM and wiring included.
 2. **Print the V4 enclosure** for the development board path: four parts, on [Printables](https://www.printables.com/model/1839324) or [on GitHub](https://github.com/The-Open-Music-Box/enclosure).
 3. **Flash the firmware straight from your browser**, nothing to install: [theopenmusicbox.com/en/build/flash](https://theopenmusicbox.com/en/build/flash/).
-4. **Install the app**, add your music and stories, link them to cards.
+4. **Install the app** on [iPhone (TestFlight)](https://testflight.apple.com/join/5vC2Dfzg) or [Android (join the testers group)](https://groups.google.com/g/tmb-android-beta), add your music and stories, link them to cards.
 
 <br/>
 
@@ -104,7 +104,7 @@ Handy with tools? The assembly guide, the parts list and the software are on the
 - **Raspberry Pi proof of concept**: validated, [source available](https://github.com/The-Open-Music-Box/raspberrypi-firmware) (archived)
 - **ESP32 firmware**: beta, installable from the browser
 - **iOS app**: open beta on [TestFlight](https://testflight.apple.com/join/5vC2Dfzg)
-- **Android app**: closed beta, [become a tester](mailto:contact@theopenmusicbox.com?subject=I%20want%20to%20test%20the%20Android%20beta)
+- **Android app**: closed beta, [join the testers group](https://groups.google.com/g/tmb-android-beta), open to everyone
 - **Development board path**: available, 3D enclosure V4 published
 - **The Open Music Box player board**: in design
 
